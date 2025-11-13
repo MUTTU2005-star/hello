@@ -1,0 +1,39 @@
+OverallQual: Overall material and finish quality.
+
+GrLivArea: Above grade (ground) living area in square feet.
+RStudio Pubs
++1
+Nitin Gupta
++1
+
+TotRmsAbvGrd: Total rooms above grade (does not include bathrooms).
+
+GarageCars: Size of garage in car capacity.
+
+GarageArea: Size of garage in square feet.
+
+TotRmsAbvGrd: Total rooms above grade (does not include bathrooms).
+
+BsmtFinSF1: Type 1 finished square feet.
+
+BsmtFinSF2: Type 2 finished square feet.
+
+BsmtUnfSF: Unfinished square feet of basement area.
+
+TotalBsmtSF: Total square feet of basement area.
+
+1stFlrSF: First Floor square feet.
+
+2ndFlrSF: Second floor square feet.
+
+Fireplaces: Number of fireplaces.
+MachineLearningMastery.com
++7
+Rotimi S Omosewo
++7
+limbachia.github.io
++7
+
+PoolArea: Pool area in square feet.
+
+YrSold: Year Sold.
